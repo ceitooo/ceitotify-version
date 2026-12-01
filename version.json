@@ -1,5 +1,5 @@
 {
-  "version": "2.3.9",
-  "notes": "Ceitotify 2.3.9: vuelven a bloquearse los anuncios (Spotify se actualizaba y dejaba Ceitotify apagado) y desde ahora las versiones nuevas se instalan solas al cerrar Spotify.",
+  "version": "2.3.10",
+  "notes": "Ceitotify 2.3.10: vuelve a instalarse en Spotify 1.3.11 (el instalador cortaba diciendo que faltaban archivos que Spotify no usa) y se instala aunque Spotify nunca se haya abierto.",
   "url": "Se instala sola al cerrar Spotify, o desde CeitoTweaks."
 }
