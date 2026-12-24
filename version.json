@@ -1,5 +1,5 @@
 {
-  "version": "2.3.10",
-  "notes": "Ceitotify 2.3.10: vuelve a instalarse en Spotify 1.3.11 (el instalador cortaba diciendo que faltaban archivos que Spotify no usa) y se instala aunque Spotify nunca se haya abierto.",
+  "version": "3.0.0",
+  "notes": "Ceitotify 3.0.0: interfaz e intro nuevas, el bloqueo de anuncios se revisa y se repara solo, más fondos y efectos, y consume más o menos la mitad.",
   "url": "Se instala sola al cerrar Spotify, o desde CeitoTweaks."
 }
